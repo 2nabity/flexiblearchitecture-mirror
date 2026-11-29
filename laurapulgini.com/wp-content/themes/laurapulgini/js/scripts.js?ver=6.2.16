@@ -1,0 +1,12 @@
+jQuery(function(){
+	// _BLANK on external URL
+	jQuery("a[href^='http:']:not([href*='" + window.location.host + "'])").each(function() {               
+		jQuery(this).attr("target", "_blank");
+	});
+	
+	// Toggle Modal Navigation Menu
+	jQuery(".toggleModalNav").click(function(event){
+		event.preventDefault();
+		jQuery('#modalnav').toggle();
+	});
+});
